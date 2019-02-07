@@ -39,7 +39,24 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 |Easy to operate|0|***|0|1|1|
 |duration|1|1|***|1|3|
 |rugged|0|0|0|***|0|
-                                                                         
+                            
+Rank priority wise the objectives in order of decreasing value importance and the list is
+### 1.Duration
+### 2.strong and durable
+### 3.Easy to operate
+### 4.rugged
+
+based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
+
+ ## problem definition version 1.1
+
+Design a device,with long working duration continuously to 2 hours,should have strong and durable body,easy to operate and rugged in nature.
+
+## Identify the constrains
+
+###### 1.cost should not exceed rs.4000.
+#####  2.the device should build minimum 2 feet height castle.
+#####  3.the weight of device should not exceed 3 kg.                                               
 
 
 

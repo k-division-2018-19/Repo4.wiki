@@ -1,6 +1,6 @@
 # need statement 
 
-A client is looking for a castle building robot which is able to work for long time,strong and durable,efficient and easy to use.
+A client is looking for a castle building robot which is able to work for long time,have a strong and durable body ,efficient and easy to use.It will have several other features like automatic mode of operation, less weight and alarming system when heavy load is lifted by it.
 
 ## introduction to castle building robot
 
@@ -19,7 +19,18 @@ castle building robots are biometric autonomous robots capable of building compl
 
 sources for information are:
 #### 1.YOUTUBE:
-(a)https://youtu.be/DQ5Elbvvr1M: This is a 3D printed concrete castle which is of 12 feet tall .it is built by layer  of concrete it is a extrude that splits out the layer of concrete in whatever pattern we program 
+(a)https://youtu.be/DQ5Elbvvr1M: This is a 3D printed concrete castle which is of 12 feet tall .it is built by layer  of concrete it is a extrude that splits out the layer of concrete in whatever pattern we program
+##### (b) https://youtu.be/P8XFsakDn-k: Termite robots build castle with no human help .the robot isn’t thrown off if bricks are displaced
+ these small robots can build the castle without plan these can detect the special blocks using IR sensors and using simple inputs the robot can move bricks around to build complete structure
+#### 2. BUILD THE ROBOT (book)
+Build the robot gives readers on overview of the history of robotics .everything you need to build to build there moving robot is included .
+it offers a unique building and learning experience as you assemble three types of moving robot models .it illustrates the intriguing facts about robot ,plus 62 slotted model
+
+![](https://cdn.dribbble.com/users/320587/screenshots/1750765/dribbble-book-cover.jpg)
+
+#### 3.WIKIPEDIA:
+   https://www.instructables.com/id/Building-the-Builder-Robot/  the bulder robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system.
+
 
 ## EXISTING SOLUTION
 
@@ -31,7 +42,7 @@ sources for information are:
 
 
 ##### 2. TERMITES ROBOTS
-https://youtu.be/P8XFsakDn-k
+
 termites robots build castles with no human help. the robots isn't thrown off if bricks are displaced .these small robots can built the castle without plan. this can select the special blocks using IR sensors and using  simple inputs the robots can move bricks around to build complex structures.
 
 ![](https://html1-f.scribdassets.com/9598fyd43k3ogdvt/images/8-44f4153d00.jpg)

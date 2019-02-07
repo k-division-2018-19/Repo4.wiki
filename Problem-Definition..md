@@ -52,11 +52,27 @@ based on information gathered through interaction with clients ,initial survey a
 
 Design a device,with long working duration continuously to 2 hours,should have strong and durable body,easy to operate and rugged in nature.
 
-## Identify the constrains
+## Identify the constraints
 
 ###### 1.cost should not exceed rs.4000.
 #####  2.the device should build minimum 2 feet height castle.
-#####  3.the weight of device should not exceed 3 kg.                                               
+#####  3.the weight of device should not exceed 3 kg.     
+
+## Problem Definition Version 1.2
+
+Design a device, with long working duration ,strong and durable body ,easy to operate and all terrain movable.
+Along with all these features the cost of device should not exceed Rs.4000,should build minimum 2 feet height castle and the device weight should not exceed 3 kg.
+
+## establish functions
+
+###### 1.machine should be able to make different varieties of castle.
+###### 2.machine should  alert us when it lifts more than 2 kg of weight.
+###### 3. Automatic mode of operation.
+
+## Problem Definition version 1.3
+
+design a device with long working duration of 2 hours continuously,easy to operate,which can be operated on rough surfaces.Along with all these features its cost should Rs.4000,the device can build minimum 2 feet height castle,its weight should not exceed 3 kg.It can perform certain functions like it is able to make different variety of castle,have automatic mode of operation,should alert the user when it lifts more than 2 kg of weight  and it must be strong and durable. 
+                                          
 
 
 

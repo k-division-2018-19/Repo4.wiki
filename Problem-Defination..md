@@ -25,12 +25,20 @@
 
 ## identify the clients objectives
 step 1:Prepare a list of design objectives .Priority among various is set through a technique called pair-wise comparison chart.
-|S.no.|Objective|
+
+| S.no. | Objective |
 |-|-|
-|01|the device must be strong and durable|
-|02|device must be movable on  all terrain|
-|03|Device must work efficiently for 2 hours|
-|04|Device must be safe and easy to use.|
+| 01 | the device must be strong and durable |
+| 02 | device must be movable on  all terrain |
+| 03 | Device must work efficiently for 2 hours |
+| 04 | Device must be safe and easy to use. |
+
+|objective|Strong and durable|Easy to operate|duration|Rugged|score|
+|-|-|-|-|-|-|
+|Strong and durable|***|1|0|1|2|
+|Easy to operate|0|***|0|1|1|
+|duration|1|1|***|1|3|
+|rugged|0|0|0|***|0|
                                                                          
 
 

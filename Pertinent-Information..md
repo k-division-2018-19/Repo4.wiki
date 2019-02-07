@@ -18,12 +18,15 @@ castle building robots are biometric autonomous robots capable of building compl
 ## information source
 
 sources for information are:
+#### 1.YOUTUBE:
+(a)https://youtu.be/DQ5Elbvvr1M: This is a 3D printed concrete castle which is of 12 feet tall .it is built by layer  of concrete it is a extrude that splits out the layer of concrete in whatever pattern we program 
 
 ## EXISTING SOLUTION
 
 
-##### 1.3-D printed concrete castle:https://youtu.be/DQ5Elbvvr1M
+##### 1.3-D printed concrete castle:
   this is a 3-D printed concrete castle  which is off 12 feet tall.it is built by layer of concrete. it is a extrude that spits out the layer of concrete in whatever pattern we program.
+![](https://images-na.ssl-images-amazon.com/images/I/41p6P6tM2iL._SX425_.jpg)
 
 
 
@@ -37,4 +40,26 @@ termites robots build castles with no human help. the robots isn't thrown off if
 This robotic crane can build a house in just two day fast brick robotics created the haclrian X this 30 meter crane is attached to a truck and can lay bricks with lighting speed TO 1,000 bricks an 
 Hour its cost nearly $ million to develop .it could hit construction sites in one year. 
 ![](http://www.nxtprograms.com/robot_arm/DCP_4304.JPG)
+
+## COMPONENTS, SUB COMPONENTS NEEDED FOR DESIGN 
+|Sl. No.|	Components/Parts used |	Mechanisms/Working principal identified	|
+|-|-|-|
+|1.|	Arduino Wi-Fi adapter(Electronic)	|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|
+||Motors, Chassis(Mechanical)	|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment|	
+|2.|	IR-sensor(ELectronic)	|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings	
+||Servomotor(Mechanical)|	A servo motor is an electrical device which can push or rotate an object with great precision|	
+|3.|	Circuit Board(Electronic)	|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|	
+||180 rotation micro servo's	|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.	|
+
+## cost estimation
+
+|sl.no.|components|price|
+|-|-|-|
+|1|arduino mego+ cable|rs. 600|
+|2|IR sensor|rs.50|
+|3| 30 rpm dc MOTOR|rs.200|
+|4|2 CHANNEL relay|rs.70|
+|5|potentiometer 10K|rs.30|
+|6|stepper motor+driver|rs.250|
+|7|12V 2A adapter|rs.200|
 

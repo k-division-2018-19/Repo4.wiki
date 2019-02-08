@@ -28,21 +28,21 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 
 | SL.no. | Objective |
 |-|-|
-| 01 | the device must be strong and durable |
+| 01 | Device should properly handle of blocks |
 | 02 | device must be movable on  all terrain |
 | 03 | Device must work efficiently for 2 hours |
 | 04 | Device must be safe and easy to use. |
 
 |objective|Proper handling of blocks|Easy to operate|duration|Rugged|score|
 |-|-|-|-|-|-|
-|Proper handling of blocks|***|1|0|1|2|
+|Proper handling of blocks|***|1|1|1|3|
 |Easy to operate|0|***|0|1|1|
-|Duration of working|1|1|***|1|3|
+|Duration of working|0|1|***|1|2|
 |Rugged|0|0|0|***|0|
                             
 Rank priority wise the objectives in order of decreasing value importance and the list is
-### 1.Duration Of working
-### 2.Proper handling of blocks.
+### 1.Proper handling of blocks.
+### 2.Duration of working.
 ### 3.Easy to operate
 ### 4.rugged
 

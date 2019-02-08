@@ -20,7 +20,7 @@
 |-|-|
 |1.Based on the clients need the device should build minimum 2 feet height castle|Device must build minimum 2 feet height castle|
 |2. The device is expected to be used on different types of terrain|Device should be all-terrain movable|
-|3.According to the survey and clients need the device expected to be operated for 2 hours continuously|Device must functions for 2 hours not less than that|
+|3.According to the survey and clients need the device expected to be operated for 2 hours continuously|Device must functions for 2 hours ,not less than that|
 |4.Machine expected to be wireless|machine must be wireless|
 
 ## Identify the clients objectives

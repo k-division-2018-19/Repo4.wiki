@@ -5,9 +5,10 @@
 |Questions asked by clients| Answer given by us| This question helps the designer to|
 |-|-|-|
 |1.How much time is required to build a normal castle by your machine?|depending on the model of the castle|objective|
+|2.Is your machine capable to handle the blocks properly?|device must handle the blocks properly|objective| 
 |2.What should be the design of the device?|design is easy and comfortable to use|objective|
 |3.Is machine is rugged or not?|yes|objective|                                       
-|4.How long does the castle building machine be operated?|upto two hours continuously|objective|
+|5.How long does the castle building machine be operated?|upto two hours continuously|objective|
 |1.What is the budget for this device?|maximum upto Rs 4000/-|constraint|
 |2.What should be the minimum height of castle,the machine is capable to build?|more than 2 feet|constraint|
 |3.How much should the device weigh?|upto 3 kgs|constraint|

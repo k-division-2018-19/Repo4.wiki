@@ -1,6 +1,6 @@
 1. Designers: Prince Kumar,Prasann Kshirasagar,Preeti Bhandiwad,Prateek Sudambi.
-2. Client:  Prashant Narayankar sir.
-3. Users: Prashant Narayankar sir.
+2. Client: Ram Charan.
+3. Users: Jeeva. 
 
 |Questions asked by clients| Answer given by us| This question helps the designer to|
 |-|-|-|

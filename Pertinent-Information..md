@@ -5,7 +5,7 @@ A client is looking for a castle building robot which is able to work for long t
 ## Introduction to castle building robot
 
 A castle building robot is a machine that fulfills the need of making castles with using different modes of operations.
-It builds castle wi## thout using human help.Dirty tasks may include welding, grinding, molding and casting that this robot can easily performed.When robots are used to perform these tasks,it enables human workers to partake in more meaningful and creative pursuits. In manufacturing, robots often perform tasks which are very dangerous for people .
+It builds castle without using human help.Dirty tasks may include welding, grinding, molding and casting that this robot can easily performed.When robots are used to perform these tasks,it enables human workers to partake in more meaningful and creative pursuits. In manufacturing, robots often perform tasks which are very dangerous for people .
 castle building robots are biometric autonomous robots capable of building complex structures without a central controller. A prototype team of termite-inspired robots was demonstrated by Harvard University researchers in 2014, following four years of development. Their engineering was inspired by the complex mounds that termites build, and was accomplished by developing simple rules to allow the robots to navigate and move building blocks in their environment. By following these simple rules, the robots could construct complex structures through a process called stigmergy, without requiring constant human instruction or supervision.
 
 ## Benefits of castle building robot.

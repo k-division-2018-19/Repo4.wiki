@@ -6,8 +6,7 @@
 |-|-|-|
 |1.what type of machine you want?| a castle  building machine |objective|
 |2.which material do you need for castle building?|material used should be light weight and easy to carry.|objective| 
-|3.what should be mode of operation you want?|automatic mode of operation|objective|
-|4.do you want machine to be rugged?|yes,machine should be rugged|objective|                 
+|3.do you want machine to be rugged?|yes,machine should be rugged|objective|                 
 |1.What is your budget?|maximum upto Rs 4000/-|constraint|
 |2.What should be the minimum height of castle you expect from machine ?|nearly 10 inch|constraint|
 |3.How much should the device weigh?|upto 3 kgs|constraint|
@@ -34,26 +33,24 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 | 04 | Device must be automatic.|
 | 05 | Device should handle blocks properly|
 
-|objective|build a castle |Proper handling of blocks|automatic |lifting capacity |Rugged|score|
-|-|-|-|-|-|-|-|
-|build a castle|***|1|1|1|1|4|
-|Proper handling of blocks|0|***|1|1|1|3|
-|Automatic|0|0|***|0|1|2|
-|Lifting capacity|0|0|0|***|1|1|
-|Rugged|0|0|0|0|***|0|0|
+|objective|build a castle |Proper handling of block |lifting capacity |Rugged|score|
+|-|-|-|-|-|-|
+|build a castle|***|1|1|1|4|
+|Proper handling of blocks|0|***|1|1|3|
+|Lifting capacity|0|0|0|***|1|
+|Rugged|0|0|0|0|***|0|
                             
 Rank priority wise the objectives in order of decreasing value importance and the list is
 ### 1.build a castle.
 ### 2.proper block handling.
-### 3.automatic.
-### 4.lifting capacity.
-### 5.rugged.
+### 3.lifting capacity.
+### 4.rugged.
 
-based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
+Based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
 
- ## problem definition version 1.1
+ ## Problem definition version 1.1
 
-Design a device which should build a castle with proper block handling ,automatic in nature,should have certain lifting capacity and rugged in nature.
+Design a device which should build a castle with proper block handling ,should have certain lifting capacity and rugged in nature.
 
 ## Identify the constraints
 
@@ -64,7 +61,7 @@ Design a device which should build a castle with proper block handling ,automati
 
 ## Problem Definition Version 1.2
 
-Design a device which should build a castle with proper block handling ,automatic in nature, should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.
+Design a device which should build a castle with proper block handling,should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.
 
 
 ## Establish functions
@@ -77,7 +74,7 @@ Design a device which should build a castle with proper block handling ,automati
 
 ## Problem Definition version 1.3
 
-Design a device which should build a castle with proper block handling ,automatic in nature, should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.with several features like checking the orentation before placing the block,alert us when it lifts more than 50 grams of material,automatic and detect special blocks using IR sensors.
+Design a device which should build a castle with proper block handling ,should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.with several features like checking the orentation before placing the block,alert us when it lifts more than 50 grams of material,automatic and detect special blocks using IR sensors.
 
 
 

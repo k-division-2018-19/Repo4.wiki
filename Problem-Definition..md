@@ -33,24 +33,24 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 | 03 | Device must work efficiently for 2 hours |
 | 04 | Device must be safe and easy to use. |
 
-|objective|Strong and durable|Easy to operate|duration|Rugged|score|
+|objective|Proper handling of block|Easy to operate|duration|Rugged|score|
 |-|-|-|-|-|-|
-|Strong and durable|***|1|0|1|2|
+|Proper handling of block|***|1|0|1|2|
 |Easy to operate|0|***|0|1|1|
 |Duration of working|1|1|***|1|3|
 |rugged|0|0|0|***|0|
                             
 Rank priority wise the objectives in order of decreasing value importance and the list is
 ### 1.Duration Of working
-### 2.strong and durable
+### 2.Proper handling of block.
 ### 3.Easy to operate
 ### 4.rugged
 
-based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
+Based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
 
  ## problem definition version 1.1
 
-Design a device,with long working duration continuously to 2 hours,should have strong and durable body,easy to operate and rugged in nature.
+Design a device,with long working duration continuously to 2 hours,should have proper handling of blocks,easy to operate and rugged in nature.
 
 ## Identify the constraints
 
@@ -60,7 +60,7 @@ Design a device,with long working duration continuously to 2 hours,should have s
 
 ## Problem Definition Version 1.2
 
-Design a device, with long working duration ,strong and durable body ,easy to operate and all terrain movable.
+Design a device, with long working duration ,having proper handling of blocks ,easy to operate and all terrain movable.
 Along with all these features the cost of device should not exceed Rs.4000,should build minimum 2 feet height castle and the device weight should not exceed 3 kg.
 
 ## Establish functions
@@ -71,7 +71,7 @@ Along with all these features the cost of device should not exceed Rs.4000,shoul
 
 ## Problem Definition version 1.3
 
-Design a device with long working duration of 2 hours continuously,easy to operate,which can be operated on all type rough surfaces as well.Along with all these features its cost should not be more than Rs.4000,the device can be able to build minimum 2 feet height castle and its weight should not exceed 3 kg.It can also  perform certain functions like it is able to make different variety of castle,have automatic mode of operation,should alert the user when it lifts more than 2 kg of weight  and it must be strong and durable. 
+Design a device with long working duration of 2 hours continuously,having proper handling of blockseasy to operate,which can be operated on all type rough surfaces as well.Along with all these features its cost should not be more than Rs.4000,the device can be able to build minimum 2 feet height castle and its weight should not exceed 3 kg.It can also  perform certain functions like it is able to make different variety of castle,have automatic mode of operation,should alert the user when it lifts more than 2 kg of weight  and it must be strong and durable. 
                                           
 
 

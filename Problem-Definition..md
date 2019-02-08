@@ -39,15 +39,16 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 |-|-|-|-|-|-|-|
 |build a castle|***|1|1|1|1|4|
 |Proper handling of blocks|0|***|1|1|1|3|
-|Automatic|0|0|***|0|1|1|2|
+|Automatic|0|0|***|0|1|2|
 |Lifting capacity|0|0|0|***|1|1|
 |Rugged|0|0|0|0|***|0|0|
                             
 Rank priority wise the objectives in order of decreasing value importance and the list is
-### 1.Proper handling of blocks.
-### 2.Duration of working.
-### 3.Easy to operate.
-### 4.Rugged.
+### 1.build a castle.
+### 2.proper block handling.
+### 3.automatic.
+### 4.lifting capacity.
+### 5.rugged.
 
 based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
 

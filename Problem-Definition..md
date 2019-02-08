@@ -43,8 +43,8 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 Rank priority wise the objectives in order of decreasing value importance and the list is
 ### 1.Proper handling of blocks.
 ### 2.Duration of working.
-### 3.Easy to operate
-### 4.rugged
+### 3.Easy to operate.
+### 4.Rugged.
 
 based on information gathered through interaction with clients ,initial survey and completing phase one the problem definition is formulated as follows,
 

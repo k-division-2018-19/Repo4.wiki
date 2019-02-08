@@ -71,7 +71,7 @@ Along with all these features the cost of device should not exceed Rs.4000,shoul
 
 ## Problem Definition version 1.3
 
-design a device with long working duration of 2 hours continuously,easy to operate,which can be operated on rough surfaces.Along with all these features its cost should Rs.4000,the device can build minimum 2 feet height castle,its weight should not exceed 3 kg.It can perform certain functions like it is able to make different variety of castle,have automatic mode of operation,should alert the user when it lifts more than 2 kg of weight  and it must be strong and durable. 
+Design a device with long working duration of 2 hours continuously,easy to operate,which can be operated on all type rough surfaces as well.Along with all these features its cost should not be more than Rs.4000,the device can be able to build minimum 2 feet height castle and its weight should not exceed 3 kg.It can also  perform certain functions like it is able to make different variety of castle,have automatic mode of operation,should alert the user when it lifts more than 2 kg of weight  and it must be strong and durable. 
                                           
 
 

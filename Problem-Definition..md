@@ -63,7 +63,7 @@ Design a device,with long working duration continuously to 2 hours,should have s
 Design a device, with long working duration ,strong and durable body ,easy to operate and all terrain movable.
 Along with all these features the cost of device should not exceed Rs.4000,should build minimum 2 feet height castle and the device weight should not exceed 3 kg.
 
-## establish functions
+## Establish functions
 
 ###### 1.machine should be able to make different varieties of castle.
 ###### 2.machine should  alert us when it lifts more than 2 kg of weight.

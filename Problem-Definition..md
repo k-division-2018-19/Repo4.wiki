@@ -1,20 +1,19 @@
 1. Designers: Prince Kumar,Prasann Kshirasagar,Preeti Bhandiwad,Prateek Sudambi.
-2. Client: Ram Charan.
-3. Users: Jeeva. 
+2. Client: Suresh 
+3. Users: Ramesh 
 
 |Questions asked by developers to client| Answer given by client| This question helps the designer to|
 |-|-|-|
-|1.what should be the time requirement to built the castle?| In 1 week|objective|
-|2.which material do you need for castle building?|material used should be light weight and easy to handle|objective| 
-|2.What should be the design of the device?|design is easy and comfortable to use|objective|
-|3.Is machine is rugged or not?|yes|objective|                                       
-|5.How long does the castle building machine be operated?|upto two hours continuously|objective|
-|1.What is the budget for this device?|maximum upto Rs 4000/-|constraint|
-|2.What should be the minimum height of castle,the machine is capable to build?|more than 2 feet|constraint|
+|1.what type of machine you want?| a castle  building machine |objective|
+|2.which material do you need for castle building?|material used should be light weight and easy to carry.|objective| 
+|3.what should be mode of operation you want?|automatic mode of operation|objective|
+|4.do you want machine to be rugged?|yes,machine should be rugged|objective|                 
+|1.What is your budget?|maximum upto Rs 4000/-|constraint|
+|2.What should be the minimum height of castle you expect from machine ?|nearly 10 inch|constraint|
 |3.How much should the device weigh?|upto 3 kgs|constraint|
-|1.Do you want the machine to be versatile?|it is versatile and do several functions|function|
-|2.Do you want to be alerted when the machine reaches its maximum lifting capacity?|yes it will alert us when it reaches maximum lifting capacity|function|
-|3.Do you automatic or manual mode of operations?|it will work automatically|function|
+|4.for how many hours do you want from machine to work continuously?|nearly 2 hrs|constraint|
+|1.Do you want to be alerted when the machine reaches its maximum lifting capacity?|yes it should alert  when it reaches maximum lifting capacity|functions|
+|2.what other features do you expecting from machine?|it should check the orientation of blocks properly ,detect special blocks and correct misplaced blocks.|functions|
 
 ## Obtain the information through the basic survey and customer interaction and arrive at requirements.
 |Objectives and from Lit.Survey|Requirements|

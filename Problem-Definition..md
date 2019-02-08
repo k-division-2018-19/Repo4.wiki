@@ -37,11 +37,11 @@ step 1:Prepare a list of design objectives .Priority among various is set throug
 |-|-|-|-|-|-|
 |Strong and durable|***|1|0|1|2|
 |Easy to operate|0|***|0|1|1|
-|duration|1|1|***|1|3|
+|Duration of working|1|1|***|1|3|
 |rugged|0|0|0|***|0|
                             
 Rank priority wise the objectives in order of decreasing value importance and the list is
-### 1.Duration
+### 1.Duration Of working
 ### 2.strong and durable
 ### 3.Easy to operate
 ### 4.rugged

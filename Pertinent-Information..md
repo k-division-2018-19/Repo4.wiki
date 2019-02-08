@@ -1,23 +1,23 @@
-# need statement 
+# Need statement 
 
 A client is looking for a castle building robot which is able to work for long time,have a strong and durable body ,efficient and easy to use.It will have several other features like automatic mode of operation, less weight and alarming system when heavy load is lifted by it.
 
-## introduction to castle building robot
+## Introduction to castle building robot
 
 A castle building robot is a machine that fulfills the need of making castles with using different modes of operations.
 It builds castle wi## thout using human help.Dirty tasks may include welding, grinding, molding and casting that this robot can easily performed.When robots are used to perform these tasks,it enables human workers to partake in more meaningful and creative pursuits. In manufacturing, robots often perform tasks which are very dangerous for people .
 castle building robots are biometric autonomous robots capable of building complex structures without a central controller. A prototype team of termite-inspired robots was demonstrated by Harvard University researchers in 2014, following four years of development. Their engineering was inspired by the complex mounds that termites build, and was accomplished by developing simple rules to allow the robots to navigate and move building blocks in their environment. By following these simple rules, the robots could construct complex structures through a process called stigmergy, without requiring constant human instruction or supervision.
 
-## benefits of castle building robot.
-##### 1.safety
-##### 2.speed
-##### 3.consistency
-##### 4.perfection 
-##### 5.productivity
+## Benefits of castle building robot.
+##### 1.Safety
+##### 2.Speed
+##### 3.Consistency
+##### 4.Perfection 
+##### 5.Productivity
 
-## information source
+## Information source
 
-sources for information are:
+Sources for information are:
 #### 1.YOUTUBE:
 (a)https://youtu.be/DQ5Elbvvr1M: This is a 3D printed concrete castle which is of 12 feet tall .it is built by layer  of concrete it is a extrude that splits out the layer of concrete in whatever pattern we program
 ##### (b) https://youtu.be/P8XFsakDn-k: Termite robots build castle with no human help .the robot isn’t thrown off if bricks are displaced
@@ -35,7 +35,7 @@ it offers a unique building and learning experience as you assemble three types 
 ## EXISTING SOLUTION
 
 
-##### 1.3-D printed concrete castle:
+##### 1.3-D printed concrete castle buiding robot:
   this is a 3-D printed concrete castle  which is off 12 feet tall.it is built by layer of concrete. it is a extrude that spits out the layer of concrete in whatever pattern we program.
 ![](https://images-na.ssl-images-amazon.com/images/I/41p6P6tM2iL._SX425_.jpg)
 
@@ -64,13 +64,13 @@ Hour its cost nearly $ million to develop .it could hit construction sites in on
 
 ## cost estimation
 
-|sl.no.|components|price|
+|SL.no.|Components|Price|
 |-|-|-|
-|1|arduino mego+ cable|rs. 600|
-|2|IR sensor|rs.50|
-|3| 30 rpm dc MOTOR|rs.200|
-|4|2 CHANNEL relay|rs.70|
-|5|potentiometer 10K|rs.30|
-|6|stepper motor+driver|rs.250|
-|7|12V 2A adapter|rs.200|
+|1|Arduino mego+ cable|Rs. 600/-|
+|2|IR sensor|Rs.50/-|
+|3| 30 rpm dc MOTOR|Rs.200/-|
+|4|2 CHANNEL relay|Rs.70/-|
+|5|Potentiometer 10K|Rs.30/-|
+|6|Stepper motor+driver|Rs.250/-|
+|7|12V 2A adapter|Rs.200/-|
 

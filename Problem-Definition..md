@@ -53,7 +53,7 @@ based on information gathered through interaction with clients ,initial survey a
 
  ## problem definition version 1.1
 
-Design a device,with long working duration continuously to 2 hours,having proper handling of blocks,easy to operate and rugged in nature.
+Design a device which should build a castle with proper block handling ,automatic in nature,should have certain lifting capacity and rugged in nature.
 
 ## Identify the constraints
 
@@ -64,8 +64,8 @@ Design a device,with long working duration continuously to 2 hours,having proper
 
 ## Problem Definition Version 1.2
 
-Design a device, with long working duration ,having proper handling of blocks,easy to operate and all terrain movable.
-Along with all these features the cost of device should not exceed Rs.4000,should build minimum 2 feet height castle and the device weight should not exceed 3 kg.
+Design a device which should build a castle with proper block handling ,automatic in nature, should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.
+
 
 ## Establish functions
 
@@ -77,8 +77,7 @@ Along with all these features the cost of device should not exceed Rs.4000,shoul
 
 ## Problem Definition version 1.3
 
-Design a device with long working duration of 2 hours continuously,having proper handling of blocks,easy to operate,which can be operated on all type rough surfaces as well.Along with all these features its cost should not be more than Rs.4000,the device can be able to build minimum 2 feet height castle and its weight should not exceed 3 kg.It can also  perform certain functions like it is able to make different variety of castle,have automatic mode of operation,should alert the user when it lifts more than 2 kg of weight  and it must be strong and durable. 
-                                          
+Design a device which should build a castle with proper block handling ,automatic in nature, should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.with several features like checking the orentation before placing the block,alert us when it lifts more than 50 grams of material,automatic and detect special blocks using IR sensors.
 
 
 

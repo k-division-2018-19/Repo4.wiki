@@ -10,7 +10,7 @@
 |4.How long does the castle building machine be operated?|upto two hours continuously|objective|
 |1.What is the budget for this device?|maximum upto Rs 4000/-|constraint|
 |2.What should be the minimum height of castle,the machine is capable to build?|more than 2 feet|constraint|
-|3.How much should the device weigh?|constraint|?|upto 3 kgs|constraint|
+|3.How much should the device weigh?|upto 3 kgs|constraint|
 |1.Do you want the machine to be versatile?|it is versatile and do several functions|function|
 |2.Do you want to be alerted when the machine reaches its maximum lifting capacity?|yes it will alert us when it reaches maximum lifting capacity|function|
 |3.Do you automatic or manual mode of operations?|it will work automatically|function|

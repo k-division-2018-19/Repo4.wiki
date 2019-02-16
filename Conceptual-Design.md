@@ -38,12 +38,12 @@ Design a device which should build a castle with proper block handling ,should h
 |function 4 ( compare model with initial blueprint)|compare model |stop|
 
 ## Morphological chart:
-|function | mean1|mean2|mean3|mean4|
+|function | mean1|mean2|
 |-|-|-|-|-|
 |1.  code authentication   |    computer  |   arduino     |      
-|2.  detection of blocks   |        IR sensor |   bar code     |   
-|3.  detect the misplaced blocks   |      camera sensor   |    IR sensor    |  
-|4.  compare model with initial blueprint   |    comparison through programming     |        |     
+|2.  detection of blocks   |        IR sensors |   bar code     |   
+|3.  detect the misplaced blocks   |      3D sensors   |    IR sensors    |  
+|4.  compare model with initial blueprint   |    comparison through programming     |  image sensors      |     
 
 
 

@@ -39,7 +39,7 @@ Design a device which should build a castle with proper block handling ,should h
 
 ## Morphological chart:
 |function | mean1|mean2|
-|-|-|-|-|-|
+|-|-|-|
 |1.  code authentication   |    computer  |   arduino     |      
 |2.  detection of blocks   |        IR sensors |   bar code     |   
 |3.  detect the misplaced blocks   |      3D sensors   |    IR sensors    |  

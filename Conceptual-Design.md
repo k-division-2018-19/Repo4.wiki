@@ -27,6 +27,15 @@
 |function 3 ( detect the misplaced blocks)|correct misplaced blocks|place them properly|
 |function 4 ( compare model with initial blueprint)|compare model |stop|
 
+## Morphological chart:
+|function | mean1|mean2|mean3|mean4|
+|-|-|-|-|-|
+|1.     |      |     |    |    |
+|2.     |      |     |     |     |  
+|3.     |      |     |     |      |
+
+
+
 
 
 

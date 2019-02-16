@@ -1,3 +1,7 @@
+## Problem Definition 
+
+Design a device which should build a castle with proper block handling ,should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs 4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.with several features like checking the orientation before placing the block,alert us when it lifts more than 50 grams of material,automatic and detect special blocks using IR sensors.
+
 ## Inputs and outputs of the system and black box model are represented below:
 |inputs|outputs|
 |-|-|

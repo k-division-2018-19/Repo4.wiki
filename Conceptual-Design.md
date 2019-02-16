@@ -24,6 +24,12 @@ Design a device which should build a castle with proper block handling ,should h
 
 
 ## glass box representation in terms of functional blocks.
+
+
+
+
+
+
 |function|sub function 1|sub function 2|
 |-|-|-|
 |function 1 ( code authentication)|   accept the code|validate the code|
@@ -34,9 +40,14 @@ Design a device which should build a castle with proper block handling ,should h
 ## Morphological chart:
 |function | mean1|mean2|mean3|mean4|
 |-|-|-|-|-|
-|1.     |      |     |    |    |
-|2.     |      |     |     |     |  
-|3.     |      |     |     |      |
+|1.     |         |        |       |       |
+|2.     |         |        |       |       |
+|3.     |         |        |       |       |
+|4.     |         |        |       |       |
+
+
+
+
 
 
 

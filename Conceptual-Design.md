@@ -58,6 +58,7 @@ Design a device which should build a castle with proper block handling ,should h
 |4.  compare model with required design  |    comparison through programming     |  image sensors      | comparison through dimensions |   |   
 
 ## design 1
+![scanner_20190219_003130](https://user-images.githubusercontent.com/47059836/52971752-a2e23200-33de-11e9-97e7-e2b4dad614e1.jpg)
 
 
 

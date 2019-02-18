@@ -23,7 +23,9 @@ Design a device which should build a castle with proper block handling ,should h
 ##### 2.alert us when it lifts 50 grams of materials.
 ##### 3.should automatically close its work and sense special blocks using IR sensors.
 ## Function tree
-![function tree screeen](https://user-images.githubusercontent.com/47059836/52970274-43cdee80-33d9-11e9-9a34-db581a8220a9.png)
+
+![tree ss](https://user-images.githubusercontent.com/47059836/52971285-e8056480-33dc-11e9-8f35-f8ccb765076a.png)
+
 
 
 

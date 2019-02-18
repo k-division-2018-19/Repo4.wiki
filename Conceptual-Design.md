@@ -15,10 +15,10 @@ Design a device which should build a castle with proper block handling ,should h
 
 
 # function of the castle making machine
-##### 1.accepting the code and work according to blueprint.
-##### 2.sensing the shape and size of blocks and placing them in proper orientation.
-##### 3.check the misplaced block if any, and place them properly.
-##### 4.should automatically close its work after completing the castle.
+
+##### 1.sensing the shape and size of blocks and placing them in proper orientation.
+##### 2.alert us when it lifts 50 grams of materials.
+##### 3.should automatically close its work after completing the castle.
 
 ## Glass box representation
 

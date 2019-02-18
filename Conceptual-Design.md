@@ -14,11 +14,12 @@ Design a device which should build a castle with proper block handling ,should h
 
 
 
+
 # function of the castle making machine
 
 ##### 1.sensing the shape and size of blocks and placing them in proper orientation.
 ##### 2.alert us when it lifts 50 grams of materials.
-##### 3.should automatically close its work after completing the castle.
+##### 3.should automatically close its work and sense special blocks using IR sensors.
 
 ## Glass box representation
 
@@ -35,15 +36,15 @@ Design a device which should build a castle with proper block handling ,should h
 |function 1 ( code authentication)|   accept the code|validate the code|
 |function 2 ( detection of blocks)|  check the blocks |place the blocks|
 |function 3 ( detect the misplaced blocks)|correct misplaced blocks|place them properly|
-|function 4 ( compare model with initial blueprint)|compare model |stop|
+|function 4 ( compare model with required design)|compare model |stop|
 
 ## Morphological chart:
-|function | mean1|mean2|
-|-|-|-|
-|1.  code authentication   |    computer  |   arduino     |      
-|2.  detection of blocks   |        IR sensors |   bar code     |   
-|3.  detect the misplaced blocks   |      3D sensors   |    IR sensors    |  
-|4.  compare model with initial blueprint   |    comparison through programming     |  image sensors      |     
+|function | mean 1|mean 2|mean 3 |mean 4|
+|-|-|-|-|-|
+|1.  code authentication   |   password  |     O.T.P |    bio-metric methods  |  via S.M.S  |
+|2.  detection of blocks   |        IR sensors |   bar code     | image sensors   |  Block coding technique  |
+|3.  detection of weight  |  Gravimetric methods | postal scales  | weight sensors  | measuring by density  |
+|4.  compare model with required design  |    comparison through programming     |  image sensors      | comparison through dimensions |   |   
 
 
 

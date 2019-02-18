@@ -22,6 +22,8 @@ Design a device which should build a castle with proper block handling ,should h
 ##### 1.sensing the shape and size of blocks and placing them in proper orientation.
 ##### 2.alert us when it lifts 50 grams of materials.
 ##### 3.should automatically close its work and sense special blocks using IR sensors.
+## Function tree
+
 
 ## Glass box representation
 

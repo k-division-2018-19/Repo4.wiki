@@ -37,7 +37,7 @@ Design a device which should build a castle with proper block handling ,should h
 |-|-|-|
 |function 1 ( code authentication)|   accept the code|validate the code|
 |function 2 ( detection of blocks)|  check the blocks |place the blocks|
-|function 3 ( detect of weight)|check the weight of block |place them properly|
+|function 3 ( detect of weight)|check the weight of block |blow alarm when weight exceeds 50g|
 |function 4 ( compare model with required design)|compare model |stop|
 
 ## Morphological chart:

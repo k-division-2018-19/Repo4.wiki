@@ -11,6 +11,8 @@ Design a device which should build a castle with proper block handling ,should h
 
 ## black box representation
 
+![black box screen](https://user-images.githubusercontent.com/47059836/52967738-f9487400-33d0-11e9-9a11-5d0f8d1810bd.png)
+
 
 
 

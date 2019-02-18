@@ -57,6 +57,9 @@ Design a device which should build a castle with proper block handling ,should h
 |3.  detection of weight  |  Gravimetric methods | postal scales  | weight sensors  | measuring by density  |
 |4.  compare model with required design  |    comparison through programming     |  image sensors      | comparison through dimensions |   |   
 
+## design 1
+
+
 
 
 

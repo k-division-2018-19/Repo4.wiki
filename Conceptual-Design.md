@@ -72,8 +72,7 @@ Design a device which should build a castle with proper block handling ,should h
 ![img_20190219_131342](https://user-images.githubusercontent.com/47059836/52998620-b8d90c80-3449-11e9-95d4-047d299e721c.jpg)
 
 
-
-
+## design 3
 
 
 

@@ -6,7 +6,7 @@ Design a device which should build a castle with proper block handling ,should h
 |inputs|outputs|
 |-|-|
 |1.Electrical energy | mechanical energy|
-|2.pattern of castle |build the desired model of castle|
+|2.pattern or dimensions of castle |build the desired model of castle having given dimensions.|
 |3.Blocks |castle| 
 
 ## black box representation

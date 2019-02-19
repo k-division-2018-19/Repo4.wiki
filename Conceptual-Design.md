@@ -31,8 +31,7 @@ Design a device which should build a castle with proper block handling ,should h
 
 ## Glass box representation
 
-![sub function ss](https://user-images.githubusercontent.com/47059836/52971039-fc952d00-33db-11e9-9879-18d4de1e8547.png)
-
+![glass box ssssss](https://user-images.githubusercontent.com/47059836/53010785-c354cf80-3464-11e9-806a-47fe1361f959.png)
 
 
 ## glass box representation in terms of functional blocks.

@@ -27,9 +27,7 @@ Design a device which should build a castle with proper block handling ,should h
 ##### 4.stop and indicate that the work is done.
 ## Function tree
 
-![tree ss](https://user-images.githubusercontent.com/47059836/52971285-e8056480-33dc-11e9-8f35-f8ccb765076a.png)
-
-
+![function tree sssssss](https://user-images.githubusercontent.com/47059836/53079930-8862a280-351d-11e9-9a02-e7f65c40e962.png)
 
 
 ## Glass box representation

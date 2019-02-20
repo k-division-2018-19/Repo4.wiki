@@ -53,10 +53,10 @@ design a device which should pick the block and should move a certain distance a
 ## Morphological chart:
 |function | mean 1|mean 2|mean 3 |mean 4|
 |-|-|-|-|-|
-|1.   pick the blocks |   grabbler  |     claws |  vacuum pressure | |
-|2.    place of blocks |      grabbler  |  claws      | vacuum pressure  |    |
-|3.  orient the blocks |  IR sensors | colour sensor(TCS230) | colour sensors(TCS3200) |   |
-|4.   stop and indicate  |    stop grabbler movement |  alarms     | flash lights|   |   
+|1.   pick the blocks |   grabbler  |     claws |  vacuum pressure |talon |
+|2.    place of blocks |      grabbler  |  claws      | vacuum pressure  | talon   |
+|3.  orient the blocks |  IR sensors | colour sensor(TCS230) | colour sensors(TCS3200) | arduino  |
+|4.   stop and indicate  |    stop grabbler movement |  alarms     | flash lights|   beep sound|   
 
 ## Design 1
 

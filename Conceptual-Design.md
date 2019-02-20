@@ -2,7 +2,7 @@
 
 ## Problem Definition 
 
-Design a device which should build a castle with proper block handling ,should have certain lifting capacity and rugged in nature.Along with this it cost should not exceed Rs 4000/-,it should build minimum 10 inch castle,weight should not exceed 3 kg with minimum 2 hours working duration continuously.with several features like checking the orientation before placing the block,alert us when it lifts more than 50 grams of material,automatic and detect special blocks using IR sensors.
+design a device which should pick the block and should move a certain distance and should place the blocks normally  and should orient the blocks in proper position based on color of the blocks. after completion of building castle the machine should automatically stop and indicate the user. the machine should be affordable. it should build a castle about 12 inches. The machine should be movable and the arm should move around 120 degrees and the claws of the machine should have minimum 2 degree of freedom
 
 ## Inputs and outputs of the system and black box model are represented below:
 |inputs|outputs|

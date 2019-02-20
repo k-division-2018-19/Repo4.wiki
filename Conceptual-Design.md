@@ -32,7 +32,7 @@ Design a device which should build a castle with proper block handling ,should h
 
 ## Glass box representation
 
-![glass box ssssss](https://user-images.githubusercontent.com/47059836/53011120-9ce36400-3465-11e9-9b5d-30a7b9709cb7.png)
+![glass box ssssssssss](https://user-images.githubusercontent.com/47059836/53081786-8864a180-3521-11e9-9d16-27f50bd15816.png)
 
 
 

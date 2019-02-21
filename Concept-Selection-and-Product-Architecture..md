@@ -2,11 +2,11 @@
 
 |objectives| Weightage|
 |-|-|
-|1. build a castle |     |
-|2.lifting capacity|  |
-|3. Movability|  |
-|4.automatic|   |
-|5.proper handling of blocks||
+|1. build a castle |  6  |
+|2.lifting capacity| 7|
+|3. Movability| 8 |
+|4.automatic|3|
+|5.proper handling of blocks|5|
 
 ## pugh chart
 

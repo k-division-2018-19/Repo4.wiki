@@ -73,6 +73,7 @@ design a device which should pick the block and should move a certain distance a
 ## design 3
 
 
+![img_20190221_135728](https://user-images.githubusercontent.com/47136933/53154951-f40e4380-35e1-11e9-883f-63cb7253bc73.jpg)
 
 
 ## design 4

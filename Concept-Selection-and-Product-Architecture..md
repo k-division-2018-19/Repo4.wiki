@@ -5,7 +5,7 @@
 |1. build a castle |  6  |
 |2.lifting capacity| 7|
 |3. Movability| 8 |
-|4.automatic|3|
+|4.automatic|4|
 |5.proper handling of blocks|5|
 
 ## pugh chart

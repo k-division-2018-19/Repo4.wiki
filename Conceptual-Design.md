@@ -80,6 +80,8 @@ design a device which should pick the block and should move a certain distance a
 
 
 
+![img_20190221_135752](https://user-images.githubusercontent.com/47136933/53155007-228c1e80-35e2-11e9-8aca-04293d3105df.jpg)
+
 
 
 

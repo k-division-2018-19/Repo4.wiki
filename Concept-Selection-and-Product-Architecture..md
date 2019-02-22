@@ -21,6 +21,8 @@
 |- score||-8|0|0|-16|
 |total||10|0|44|-5|
 
+the best concept selected is design 3.
+
 ## justifications
 
 |design no.|objectives|score given|justification|

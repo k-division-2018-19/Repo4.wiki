@@ -32,7 +32,7 @@ design a device which should pick the block and should move a certain distance a
 
 ## Glass box representation
 
-![glass box ssssssssss](https://user-images.githubusercontent.com/47059836/53081786-8864a180-3521-11e9-9d16-27f50bd15816.png)
+![glass box newwwwwwwwwww](https://user-images.githubusercontent.com/47059836/53236915-6ef75d00-36bb-11e9-8780-2b67d542ef08.png)
 
 
 

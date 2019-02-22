@@ -17,9 +17,9 @@
 |3.movability|2|-|datum|0|--|
 |4.automatic|4|0|datum|0|0|
 |5.proper handling|5|+|datum|++|+|
-|+ score||+21|0|42|14|
-|- score||-2|0|0|-4|
-|total||19|0|42|-10|
+|+ score|+77|+21|0|+42|+14|
+|- score|-6|-2|0|0|-4|
+|total|+71|19|0|42|-10|
 
 the best concept selected is design 3.
 
@@ -58,6 +58,107 @@ the best concept selected is design 3.
 |4.|movability|-2|degree of freedom is less and movable in little extent.|
 ||automatic|0|same as datum|
 ||proper handling|5|wrist,joints and gripper can holds blocks firmly.|
+
+#### Functional structure for automatic castle building robot looking at the user actions and system behaviour table.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#### Identified subsystem list:
+
+|Sl.no|Sub system name|
+|-|-|
+|1| |
+|2| |
+|3| |
+|4| |
+
+### Interaction details:
+
+##### Material interactions: solids,liquids and gases that flow from one subsystem to next.
+
+##### Energy interactions: energies that must be transmitted or shielded between sub systems.
+
+##### Data interactions: signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one system to the next.
+
+##### Spatial interactions : geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
+
+|| Subsystem 1|||
+|-|-|-|-|
+||Subsystem 2|Subsystem 3|Subsystem 4|
+|Energy interaction|  |  |  |
+|Data interaction|  |  |  |
+|Material interaction|  |  |  |
+|Spatial interaction|  |  |  |
+
+##### Explaination:
+
+
+
+
+
+
+
+|| Subsystem 2|||
+|-|-|-|-|
+||Subsystem 1|Subsystem 3|Subsystem 4|
+|Energy interaction|  |  |  |
+|Data interaction|  |  |  |
+|Material interaction|  |  |  |
+|Spatial interaction|  |  |  |
+
+##### Explaination:
+
+
+
+
+
+
+|| Subsystem 3|||
+|-|-|-|-|
+||Subsystem 1|Subsystem 2|Subsystem 4|
+|Energy interaction|  |  |  |
+|Data interaction|  |  |  |
+|Material interaction|  |  |  |
+|Spatial interaction|  |  |  |
+
+##### Explaination:
+
+
+
+
+
+
+
+|| Subsystem 4|||
+|-|-|-|-|
+||Subsystem 1|Subsystem 2|Subsystem 3|
+|Energy interaction|  |  |  |
+|Data interaction|  |  |  |
+|Material interaction|  |  |  |
+|Spatial interaction|  |  |  |
+
+##### Explaination:
+
+
+
+
+
+
+
+
+
+
 
 
 

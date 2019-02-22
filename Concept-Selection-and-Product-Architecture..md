@@ -17,9 +17,9 @@
 |3.movability|8|-|datum|+|--|
 |4.automatic|4|0|datum|0|0|
 |5.proper handling|5|+|datum|++|+|
-|+ score||||||
-|- score||||||
-|total||||||
+|+ score||+18|0|44|11|
+|- score||-8|0|0|-16|
+|total||10|0|44|-5|
 
 ## justifications
 

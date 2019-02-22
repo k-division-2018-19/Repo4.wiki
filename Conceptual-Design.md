@@ -36,19 +36,11 @@ design a device which should pick the block and should move a certain distance a
 
 
 
-## glass box representation in terms of functional blocks.
 
 
 
 
 
-
-|function|sub function 1|sub function 2|
-|-|-|-|
-|function 1 ( pick the blocks)|  going to blocks |Grab the blocks|
-|function 2 ( place of blocks)| move to desired distance|place it normally|
-|function 3 ( orient the blocks)|check the colour  |arrange the blocks based on colour pattern|
-|function 4 ( stop and indicate)|check the final arrangement of blocks|stop and indicate|
 
 ## Morphological chart:
 |function | mean 1|mean 2|mean 3 |mean 4|

@@ -55,7 +55,7 @@ the best concept selected is design 3.
 |-|-|-|-|
 | |build a castle|9|build castle but building procedure is complex.|
 ||lifting capacity|0|same as datum  it can lift blocks  |
-||movability|-2|degree of freedom is less and movable in little extent.|
+|4.|movability|-2|degree of freedom is less and movable in little extent.|
 ||automatic|0|same as datum|
 ||proper handling|5|wrist,joints and gripper can holds blocks firmly.|
 

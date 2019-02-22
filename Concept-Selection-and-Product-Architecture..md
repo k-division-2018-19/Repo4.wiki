@@ -12,11 +12,11 @@
 
 |objectives|weightage|design 1|design 2|design 3|design 4|
 |-|-|-|-|-|-|
-|1.build a castle| | | | | |
-|2.lifting capacity||||||
-|3.movability||||||
-|4.automatic||||||
-|5.proper handling||||||
+|1.build a castle|6 | +|datum |++ |+ |
+|2.lifting capacity|7|+|datum|++|0|
+|3.movability|8|-|datum|+|--|
+|4.automatic|4|0|datum|0|0|
+|5.proper handling|5|+|datum|++|+|
 |+ score||||||
 |- score||||||
 |total||||||

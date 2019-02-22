@@ -27,11 +27,11 @@ the best concept selected is design 3.
 
 |design no.|objectives|score given|justification|
 |-|-|-|-|
-||build a castle |6||
-|1.|lifting capacity|7||
-||movability|-8||
-||automatic|0||
-||proper handling|+5||
+||build a castle |6|we can control claws speed through gears and build castle easily|
+|1.|lifting capacity|7|base is strong and grabbler can lift blocks easily|
+||movability|-8|not movable as it has fixed base.|
+||automatic|0|works automatically same as datum|
+||proper handling|+5|with linkage mechanism and grabbler it can handle blocks easily.|
 
 
 |design no.|objectives|score given|justification|

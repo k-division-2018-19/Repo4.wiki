@@ -36,11 +36,11 @@ the best concept selected is design 3.
 
 |design no.|objectives|score given|justification|
 |-|-|-|-|
-||build a castle |||
-||lifting capacity|||
-|2.|movability|||
-||automatic|||
-||proper handling|||
+||build a castle |datum|----|
+||lifting capacity|datum|----|
+|2.|movability|datum|----|
+||automatic|datum|----|
+||proper handling|datum|----|
 
 |design no.|objectives|score given|justification|
 |-|-|-|-|

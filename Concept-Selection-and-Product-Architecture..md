@@ -28,10 +28,10 @@ the best concept selected is design 3.
 |design no.|objectives|score given|justification|
 |-|-|-|-|
 ||build a castle |6||
-|1.|lifting capacity|||
-||movability|||
-||automatic|||
-||proper handling|||
+|1.|lifting capacity|7||
+||movability|-8||
+||automatic|0||
+||proper handling|+5||
 
 
 |design no.|objectives|score given|justification|

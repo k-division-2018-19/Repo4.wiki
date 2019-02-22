@@ -29,7 +29,7 @@ the best concept selected is design 3.
 |-|-|-|-|
 ||build a castle |9|we can control claws speed through gears and build castle easily|
 |1.|lifting capacity|7|base is strong and grabbler can lift blocks easily|
-||movability|-8|not movable as it has fixed base.|
+||movability|-2|not movable as it has fixed base.|
 ||automatic|0|works automatically same as datum|
 ||proper handling|+5|with linkage mechanism and grabbler it can handle blocks easily.|
 
@@ -46,18 +46,18 @@ the best concept selected is design 3.
 |-|-|-|-|
 | |build a castle|18|it has strong body with more stability.|
 |3.|lifting capacity|14|claws are connected with body by strong shoulders and lift blocks easily. |
-||movability|8| |
-||automatic|0||
-||proper handling|10||
+||movability|0|it has fixed base but handler and grabbler can  move freely. |
+||automatic|0|same as datum|
+||proper handling|10|  claws grab blocks properly and use of server motor enhance the handling. |
 
 
 |design no.|objectives|score given|justification|
 |-|-|-|-|
-| |build a castle|||
-||lifting capacity|||
-||movability|||
-||automatic|||
-||proper handling|||
+| |build a castle|9|build castle but building procedure is complex.|
+||lifting capacity|0|same as datum  it can lift blocks  |
+||movability|-2|degree of freedom is less and movable in little extent.|
+||automatic|0|same as datum|
+||proper handling|5|wrist,joints and gripper can holds blocks firmly.|
 
 
 

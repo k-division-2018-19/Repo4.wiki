@@ -58,6 +58,7 @@ design a device which should pick the block and should move a certain distance a
 |3.  orient the blocks |  IR sensors | colour sensor(TCS230) | colour sensors(TCS3200) | arduino  |
 |4.   stop and indicate  |    stop grabbler movement |  alarms     | flash lights|   beep sound|   
 
+
 ## Design 1
 
 ![img_20190221_135645](https://user-images.githubusercontent.com/47136933/53154785-86621780-35e1-11e9-93d1-6f7a71588eb0.jpg)

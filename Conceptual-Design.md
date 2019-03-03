@@ -45,11 +45,14 @@ design a device which should pick the block and should move a certain distance a
 ## Morphological chart:
 |function | mean 1|mean 2|mean 3 |mean 4|
 |-|-|-|-|-|
-|1.   pick the blocks |   grabbler  |     claws |  vacuum pressure |talon |
-|2.    place of blocks |      grabbler  |  claws      | vacuum pressure  | talon   |
-|3.   orient the blocks |  IR sensors | colour sensor(TCS230) | colour sensors(TCS3200) | arduino  |
-|4.   stop and indicate  |    stop grabbler movement |  alarms     | flash lights|   beep sound|   
-
+|1.   going near the blocks| wheels|  belt drive|  robotic legs  |  zig-zag fins|
+|2.   grab the blocks |   grabbler  |     claws |  vacuum pressure |talon |
+|3.     move to the desired distance | wheels|  belt drive|  robotic legs  |  zig-zag fins  |
+|4.   keep it normally | grabbler  |     claws |  vacuum pressure |talon |
+|5.   check the color  |  IR sensors | colour sensor(TCS230) | colour sensors(TCS3200) | arduino   |   
+|6.    arrange the blocks based on the color pattern|colour sensor(TCS230) | colour sensors(TCS3200)|grabbler  |     claws 
+|7. check the final arrangement|IR sensors|colour sensor(TCS230) |colour sensors(TCS3200)||
+|8.indicate the user that work is done and stop it|stop grabbler movement |  alarms     | flash lights|   beep sound|
 
 ## Design 1
 

@@ -78,10 +78,10 @@ the best concept selected is design 3.
 
 |Sl.no|Sub system name|
 |-|-|
-|1| |
-|2| |
-|3| |
-|4| |
+|1| machine movement system|
+|2| grabbing and arranging system |
+|3| checking system |
+|4| indication |
 
 ### Interaction details:
 
@@ -96,13 +96,13 @@ the best concept selected is design 3.
 || Subsystem 1|||
 |-|-|-|-|
 ||Subsystem 2|Subsystem 3|Subsystem 4|
-|Energy interaction|  |  |  |
-|Data interaction|  |  |  |
-|Material interaction|  |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction| yes  |  no| no |
+|Data interaction| no  | no |no  |
+|Material interaction| yes | no | no |
+|Spatial interaction|  yes| no |no  |
 
 ##### Explaination:
-
+subsystem interacting with subsystem 2 through mechanical energy interaction as block has to move to desired distance in order to pick it.There is material interaction of solid blocks and geometrical dimensions of blocks and degree of freedom of machines must be maintained between sub system 1 and 2.
 
 
 

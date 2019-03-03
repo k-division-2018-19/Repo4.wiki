@@ -102,7 +102,7 @@ the best concept selected is design 3.
 |Spatial interaction|  yes| no |no  |
 
 ##### Explaination:
-subsystem interacting with subsystem 2 through mechanical energy interaction as block has to move to desired distance in order to pick it.There is material interaction of solid blocks and geometrical dimensions of blocks and degree of freedom of machines must be maintained between sub system 1 and 2.
+subsystem 1 interacting with subsystem 2 through mechanical energy interaction as block has to move to desired distance in order to pick it.There is material interaction of solid blocks. There is a spatial interaction  as Geometrical dimensions of blocks and degree of freedom of machines must be maintained between sub system 1 and 2 so that machine perform well.
 
 
 
@@ -112,13 +112,13 @@ subsystem interacting with subsystem 2 through mechanical energy interaction as 
 || Subsystem 2|||
 |-|-|-|-|
 ||Subsystem 1|Subsystem 3|Subsystem 4|
-|Energy interaction|  |  |  |
-|Data interaction|  |  |  |
-|Material interaction|  |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction| yes |  no| no |
+|Data interaction|  no | yes  |  no|
+|Material interaction| yes |no  |  no|
+|Spatial interaction| yes |  yes|  no|
 
 ##### Explaination:
-
+subsystem 2 interacting with subsystem 3 with data as signals are passed between them through IR sensors and color sensors in order to arrange the blocks in terms of color and checking the final arrangement. It is interacting spatially as blocks dimensions and color are neccessary in both arranging and checking. 
 
 
 

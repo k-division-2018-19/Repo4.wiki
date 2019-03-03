@@ -130,14 +130,15 @@ subsystem 2 interacting with subsystem 3 with data as signals are passed between
 || Subsystem 3|||
 |-|-|-|-|
 ||Subsystem 1|Subsystem 2|Subsystem 4|
-|Energy interaction|  |  |  |
-|Data interaction|  |  |  |
-|Material interaction|  |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction| no | no |  yes|
+|Data interaction|  no|  yes|  yes|
+|Material interaction|no  |no  |  no|
+|Spatial interaction|  no|  yes|  no|
 
 ##### Explaination:
 
 
+subsystem 3 interacting with subsystem 4 through  electrical energy as this energy is necessary  for checking the blocks through sensors and indicating through beep sound or flash lights.They are interacting through data as after checking blocks machine send signal for indication of work completion.
 
 
 
@@ -146,14 +147,14 @@ subsystem 2 interacting with subsystem 3 with data as signals are passed between
 || Subsystem 4|||
 |-|-|-|-|
 ||Subsystem 1|Subsystem 2|Subsystem 3|
-|Energy interaction|  |  |  |
-|Data interaction|  |  |  |
-|Material interaction|  |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction|no  | no |yes  |
+|Data interaction|  no|  no|  yes|
+|Material interaction|no  |no  | no |
+|Spatial interaction|  no|  no|  no|
 
 ##### Explaination:
 
-
+subsystem 4 interacting with subsystem 3 through  electrical energy as this energy is necessary  for checking the blocks through sensors and indicating through beep sound or flash lights.They are interacting through data as after checking blocks machine send signal for indication of work completion.
 
 
 

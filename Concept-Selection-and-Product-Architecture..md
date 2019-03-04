@@ -163,6 +163,7 @@ subsystem 4 interacting with subsystem 3 through  electrical energy as this ener
 
 ## selected design
 Design 3
+![img_20190221_135728](https://user-images.githubusercontent.com/47136933/53154951-f40e4380-35e1-11e9-883f-63cb7253bc73.jpg)
 
 
 

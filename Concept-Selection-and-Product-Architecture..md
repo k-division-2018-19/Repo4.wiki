@@ -159,6 +159,7 @@ subsystem 4 interacting with subsystem 3 through  electrical energy as this ener
 
 
 ## component heirarchy
+![hierarchy](https://user-images.githubusercontent.com/47059836/53749774-249d8980-3ece-11e9-9515-924e35c6f78f.png)
 
 
 

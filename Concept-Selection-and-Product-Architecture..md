@@ -158,6 +158,7 @@ subsystem 4 interacting with subsystem 3 through  electrical energy as this ener
 
 
 
+## component heirarchy
 
 
 

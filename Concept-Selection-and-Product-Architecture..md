@@ -83,7 +83,7 @@ the best concept selected is design 3.
 |-|-|
 |1| machine movement system|
 |2| grabbing and arranging system |
-|3| checking system |
+|3| controlling system |
 |4| indication |
 
 ### Interaction details:

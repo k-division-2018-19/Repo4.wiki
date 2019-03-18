@@ -1,52 +1,52 @@
-## Sub system 1: Machine Movement System
-# 3D design
+# Sub system 1: Machine Movement System
+## 3D design
 
 
 
-# Bill Of materials
+## Bill Of materials
 
 
-# Circuit Diagram
+## Circuit Diagram
 
-# Flow Chart
+## Flow Chart
 
-## Sub system 2: grabbing and arranging system
+# Sub system 2: grabbing and arranging system
 
-# 3D design
-
-
-
-# Bill Of materials
-
-
-# Circuit Diagram
-
-# Flow Chart
-
-## Sub system 3
+## 3D design
 
 
 
-# 3D design
+## Bill Of materials
+
+
+## Circuit Diagram
+
+## Flow Chart
+
+# Sub system 3
 
 
 
-# Bill Of materials
-
-
-# Circuit Diagram
-
-# Flow Chart
-
-## Sub system 4
-
-# 3D design
+## 3D design
 
 
 
-# Bill Of materials
+## Bill Of materials
 
 
-# Circuit Diagram
+## Circuit Diagram
 
-# Flow Chart
+## Flow Chart
+
+# Sub system 4
+
+## 3D design
+
+
+
+## Bill Of materials
+
+
+## Circuit Diagram
+
+## Flow Chart

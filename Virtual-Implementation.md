@@ -78,8 +78,10 @@
 |Part Name|  Part specification| quantity|
 |-|-|-|
 |1. Arduino |Mega 2560|1|
-|2. Bluetooth serial module| HC 05|1|
+|2. Resistor|100 ohm|1|
 |3. Breadboard|-|1|
+|4.LED|basic blue 5 ohm|1|
+
 
 
 ## Circuit Diagram

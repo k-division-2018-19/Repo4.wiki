@@ -24,7 +24,7 @@
 
 ## Flow Chart
 
-# Sub system 3
+# Sub system 3:Controlling System
 
 
 
@@ -36,10 +36,11 @@
 
 
 ## Circuit Diagram
+![bluetooth circuit diagram](https://user-images.githubusercontent.com/47059836/54587491-3b072180-4a46-11e9-8f30-25afdf40676b.png)
 
 ## Flow Chart
 
-# Sub system 4
+# Sub system 4: Indication system
 
 ## 3D design
 

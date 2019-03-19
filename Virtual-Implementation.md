@@ -8,6 +8,8 @@
 
 
 ## Circuit Diagram
+![main body part circuit diagram](https://user-images.githubusercontent.com/47059836/54587627-a8b34d80-4a46-11e9-9b89-443e2649e520.png)
+
 
 ## Flow Chart
 

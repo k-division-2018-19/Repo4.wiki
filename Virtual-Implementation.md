@@ -21,6 +21,7 @@
 
 
 ## Circuit Diagram
+![claw circuit diagram](https://user-images.githubusercontent.com/47059836/54587584-89b4bb80-4a46-11e9-888a-d440892d96b1.png)
 
 ## Flow Chart
 

@@ -80,8 +80,10 @@
 |Part Name|  Part specification| quantity|
 |-|-|-|
 |1. Arduino |Mega 2560|1|
-
+|2.DC MOTORS|30 rpm|2|
 |3. Breadboard|-|1|
+|4.wheels|3 cm diameter|4|
+
 
 
 

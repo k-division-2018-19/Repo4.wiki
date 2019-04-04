@@ -17,9 +17,7 @@
 
 
 ## Circuit Diagram
-![main body part circuit diagram](https://user-images.githubusercontent.com/47059836/54587627-a8b34d80-4a46-11e9-9b89-443e2649e520.png)
-
-
+![machine movement 2](https://user-images.githubusercontent.com/47059836/55583593-d9ca9800-573f-11e9-8359-d2ed5bcd37a8.png)
 ## Flow Chart
 
 # Sub system 2: grabbing and arranging system

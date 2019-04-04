@@ -70,7 +70,7 @@
 
 ## Flow Chart
 
-# Sub system 4: Indication system
+# Sub system 4: base movement system
 
 ## 3D design
 
@@ -80,9 +80,9 @@
 |Part Name|  Part specification| quantity|
 |-|-|-|
 |1. Arduino |Mega 2560|1|
-|2. Resistor|100 ohm|1|
+
 |3. Breadboard|-|1|
-|4.LED|basic blue 5 ohm|1|
+
 
 
 

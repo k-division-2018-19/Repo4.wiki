@@ -87,6 +87,6 @@
 
 
 ## Circuit Diagram
-![indication system](https://user-images.githubusercontent.com/47059836/54587609-9df8b880-4a46-11e9-95e5-924c62ea1f55.png)
+![chessy](https://user-images.githubusercontent.com/47059836/55584715-873eab00-5742-11e9-96a4-71af9b8b2481.png)
 
 ## Flow Chart

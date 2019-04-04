@@ -36,11 +36,10 @@
 |Part Name|  Part specification| quantity|
 |-|-|-|
 |1. Arduino |Mega 2560|1|
-|2. Voltage regulator| 5V|1|
-|3. Capacitor ceramic|100 nF|1|
-|4 Electrolytic Capacitor|1 mF/50V|1|
-|5. Metal gear servo| high torque MG995|1|
-|6. Breadboard|-|1|
+|2. M2 nuts nad bolts|20 mm|4|
+|3. M3 nuts and bolts|40 mm|8|
+|4. Metal gear servo| high torque MG995|1|
+|5. Breadboard|-|1|
 
 
 

@@ -70,6 +70,8 @@
 
 ## Circuit Diagram
 
+![bluetooth](https://user-images.githubusercontent.com/47059836/56916490-9f51e200-6ad6-11e9-8c19-290a54a04084.png)
+
 ## Flow Chart
 
 # Sub system 4: base movement system

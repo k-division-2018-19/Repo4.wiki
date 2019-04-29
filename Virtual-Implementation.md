@@ -98,8 +98,4 @@
 
 
 
-
-## Circuit Diagram
-![chessy](https://user-images.githubusercontent.com/47059836/55584715-873eab00-5742-11e9-96a4-71af9b8b2481.png)
-
 ## Flow Chart

@@ -13,8 +13,9 @@
 |8. M4 bolts and nuts|100mm|4|
 |9. L clamp|2 inch|4|
 |10. M3 bolts and nuts|50 mm|8|
-|11. M4  bolts and nuts|30 mm|10|
-|12. M2 bolts and nuts|20 mm|4|
+|11. M4  bolts and nuts|30 mm|15|
+|12. M4  bolts and nuts|70 mm|5|
+
 
 
 

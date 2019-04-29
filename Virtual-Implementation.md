@@ -9,8 +9,7 @@
 |1. Arduino |Mega 2560|1|
 |2.high density foam sheet|2*2 feet 5 mm|1|
 |5. Metal gear servo| high torque MG995|2|
-|6. DC motor|30 rpm|1|
-|7. Breadboard|-|1|
+|6. Breadboard|-|1|
 |8. M4 bolts and nuts|100mm|4|
 |9. L clamp|2 inch|4|
 |10. M3 bolts and nuts|50 mm|8|
@@ -36,10 +35,11 @@
 |Part Name|  Part specification| quantity|
 |-|-|-|
 |1. Arduino |Mega 2560|1|
-|2. M2 nuts nad bolts|20 mm|4|
+|2. M2 nuts and bolts|20 mm|4|
 |3. M3 nuts and bolts|40 mm|8|
-|4. Metal gear servo| high torque MG995|1|
+|4. servo motor| SG 90|1|
 |5. Breadboard|-|1|
+|6.acrylic sheet|4mm|30*30 cm|1|
 
 
 
@@ -80,9 +80,14 @@
 |Part Name|  Part specification| quantity|
 |-|-|-|
 |1. Arduino |Mega 2560|1|
-|2.DC MOTORS|30 rpm|2|
+|2. DC MOTORS|30 rpm|1|
 |3. Breadboard|-|1|
-|4.wheels|3 cm diameter|4|
+|4. M8 nuts |10cm|4|
+|5. M8 nuts|4 cm|4|
+|6. M8 bolts||12|
+
+
+
 
 
 

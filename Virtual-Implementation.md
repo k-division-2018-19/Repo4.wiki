@@ -22,7 +22,7 @@
 
 
 ## Circuit Diagram
-![machine movement 2](https://user-images.githubusercontent.com/47059836/55583593-d9ca9800-573f-11e9-8359-d2ed5bcd37a8.png)
+![machne movement](https://user-images.githubusercontent.com/47059836/56915930-577e8b00-6ad5-11e9-9db6-6fbb9349bef7.png)
 ## Flow Chart
 
 # Sub system 2: grabbing and arranging system

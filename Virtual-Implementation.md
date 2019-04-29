@@ -45,7 +45,9 @@
 
 
 ## Circuit Diagram
-![claw circuit diagram](https://user-images.githubusercontent.com/47059836/54587584-89b4bb80-4a46-11e9-888a-d440892d96b1.png)
+
+![gripper](https://user-images.githubusercontent.com/47059836/56916001-8ac11a00-6ad5-11e9-8def-e962c6bb69ac.png)
+
 
 ## Flow Chart
 
@@ -67,7 +69,7 @@
 
 
 ## Circuit Diagram
-![bluetooth circuit diagram](https://user-images.githubusercontent.com/47059836/54587491-3b072180-4a46-11e9-8f30-25afdf40676b.png)
+![base movement](https://user-images.githubusercontent.com/47059836/56916008-914f9180-6ad5-11e9-8c0b-8e87ad72f6f8.png)
 
 ## Flow Chart
 

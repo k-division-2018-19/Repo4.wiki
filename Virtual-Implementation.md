@@ -69,7 +69,6 @@
 
 
 ## Circuit Diagram
-![base movement](https://user-images.githubusercontent.com/47059836/56916008-914f9180-6ad5-11e9-8c0b-8e87ad72f6f8.png)
 
 ## Flow Chart
 
@@ -88,6 +87,10 @@
 |4. M8 nuts |10cm|4|
 |5. M8 nuts|4 cm|4|
 |6. M8 bolts||12|
+
+## circuit diagram
+![base movement](https://user-images.githubusercontent.com/47059836/56916008-914f9180-6ad5-11e9-8c0b-8e87ad72f6f8.png)
+
 
 
 

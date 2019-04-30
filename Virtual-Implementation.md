@@ -101,3 +101,7 @@
 
 
 ## Flow Chart
+![f11](https://user-images.githubusercontent.com/47105161/56951186-cc44da00-6b54-11e9-8f6e-a4706697192f.png)
+![f2](https://user-images.githubusercontent.com/47105161/56951198-d070f780-6b54-11e9-8d0a-da48e384deb4.png)
+![f3](https://user-images.githubusercontent.com/47105161/56951205-d2d35180-6b54-11e9-8c99-4f46dc5ce131.png)
+![f4](https://user-images.githubusercontent.com/47105161/56951213-d6ff6f00-6b54-11e9-99b8-1a22734dcba3.png)

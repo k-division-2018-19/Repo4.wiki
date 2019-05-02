@@ -1,4 +1,4 @@
-#subsystem name:
+##subsystem name
 ##fabrication plan
-##subsystem photo
+##susystem image
 ##program
